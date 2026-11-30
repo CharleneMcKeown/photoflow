@@ -3,11 +3,11 @@
     {
       "slug": "birds",
       "title": "Birds",
-      "coverPhoto": "monterey",
-      "photoCount": 30,
+      "coverPhoto": "DSCF4274.jpg",
+      "photoCount": 32,
       "dateRange": {
         "from": "2017-08-25T15:06:59.000Z",
-        "to": "2026-10-17T09:50:51.000Z"
+        "to": "2026-11-15T09:40:27.000Z"
       }
     },
     {
@@ -44,10 +44,10 @@
       "slug": "misc",
       "title": "Misc",
       "coverPhoto": "moonyshot",
-      "photoCount": 7,
+      "photoCount": 8,
       "dateRange": {
         "from": "2016-10-16T21:04:05.000Z",
-        "to": "2026-08-24T11:06:11.000Z"
+        "to": "2026-11-07T09:14:15.000Z"
       }
     },
     {
@@ -671,6 +671,46 @@
       "width": 6136,
       "height": 4091,
       "dateTaken": "2026-10-17T09:50:51.000Z"
+    },
+    {
+      "id": "dscf4199",
+      "albumSlug": "birds",
+      "filename": "DSCF4199.jpg",
+      "r2Key": "birds/dscf4199",
+      "title": "",
+      "description": "",
+      "exif": {
+        "camera": "FUJIFILM X-T5",
+        "lens": "XF70-300mmF4-5.6 R LM OIS WR",
+        "focalLength": "300mm",
+        "aperture": "f/5.6",
+        "shutter": "1/300",
+        "iso": 250
+      },
+      "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABwAwCdASoUAA0AP3Ggxli0q6gjsAgCkC4JQBadAphA5QIStAAA9wLE40vD67JuWJ3vz9vHyW/v8zQipsAAAA==",
+      "width": 1983,
+      "height": 1322,
+      "dateTaken": "2026-11-06T13:50:13.000Z"
+    },
+    {
+      "id": "dscf4274",
+      "albumSlug": "birds",
+      "filename": "DSCF4274.jpg",
+      "r2Key": "birds/dscf4274",
+      "title": "",
+      "description": "",
+      "exif": {
+        "camera": "FUJIFILM X-T5",
+        "lens": "XF70-300mmF4-5.6 R LM OIS WR",
+        "focalLength": "300mm",
+        "aperture": "f/5.6",
+        "shutter": "1/105",
+        "iso": 320
+      },
+      "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoUAA0AP3Gkx1m0rCgjsAgCkC4JYwCdACHIGadvrIXAAP5WpCQYeHBt67TIqblpIvPu4p2ToorXQgvsHk7gAA==",
+      "width": 7728,
+      "height": 5152,
+      "dateTaken": "2026-11-15T09:40:27.000Z"
     },
     {
       "id": "bigby-jones",
@@ -2351,6 +2391,26 @@
       "width": 7728,
       "height": 5152,
       "dateTaken": "2026-08-24T11:06:11.000Z"
+    },
+    {
+      "id": "dscf4241",
+      "albumSlug": "misc",
+      "filename": "DSCF4241.jpg",
+      "r2Key": "misc/dscf4241",
+      "title": "",
+      "description": "",
+      "exif": {
+        "camera": "FUJIFILM X-T5",
+        "lens": "XF70-300mmF4-5.6 R LM OIS WR",
+        "focalLength": "70mm",
+        "aperture": "f/9",
+        "shutter": "1/250",
+        "iso": 800
+      },
+      "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABwAwCdASoUAA0AP3Gmy1q0rKkkMAgCkC4JZwDCgCHM4kuWqgAA/lDlspZWfXskrXTQbC4Rye2vigAA",
+      "width": 6133,
+      "height": 4089,
+      "dateTaken": "2026-11-07T09:14:15.000Z"
     },
     {
       "id": "dscf3459",
