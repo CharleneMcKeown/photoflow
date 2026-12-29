@@ -3,11 +3,11 @@
     {
       "slug": "birds",
       "title": "Birds",
-      "coverPhoto": "DSCF4274.jpg",
-      "photoCount": 32,
+      "coverPhoto": "DSCF4274",
+      "photoCount": 36,
       "dateRange": {
         "from": "2017-08-25T15:06:59.000Z",
-        "to": "2026-11-15T09:40:27.000Z"
+        "to": "2026-12-27T10:17:08.000Z"
       }
     },
     {
@@ -711,6 +711,86 @@
       "width": 7728,
       "height": 5152,
       "dateTaken": "2026-11-15T09:40:27.000Z"
+    },
+    {
+      "id": "dscf4412",
+      "albumSlug": "birds",
+      "filename": "DSCF4412.jpg",
+      "r2Key": "birds/dscf4412",
+      "title": "",
+      "description": "",
+      "exif": {
+        "camera": "FUJIFILM X-T5",
+        "lens": "XF150-600mmF5.6-8 R LM OIS WR",
+        "focalLength": "364.5mm",
+        "aperture": "f/8",
+        "shutter": "1/2400",
+        "iso": 800
+      },
+      "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoUAA0AP3Ggxli0q6gjsAgCkC4JZQAAXjJSfg8qCRjV1SwA/q6j6djTJqeoxDsJdEEDokdCQeMMhoyPKObEfJy0HpEPAeYZ1RihrcOFYAA=",
+      "width": 7728,
+      "height": 5152,
+      "dateTaken": "2026-12-19T10:40:03.000Z"
+    },
+    {
+      "id": "dscf4434",
+      "albumSlug": "birds",
+      "filename": "DSCF4434.jpg",
+      "r2Key": "birds/dscf4434",
+      "title": "",
+      "description": "",
+      "exif": {
+        "camera": "FUJIFILM X-T5",
+        "lens": "XF150-600mmF5.6-8 R LM OIS WR",
+        "focalLength": "600mm",
+        "aperture": "f/8",
+        "shutter": "1/3000",
+        "iso": 1250
+      },
+      "blurDataURL": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAgCdASoUAA0AP3Ggxli0q6ejsAgCkC4JQAAPZAAA/s/AMYF2MR29yfpXoBQA",
+      "width": 4083,
+      "height": 2722,
+      "dateTaken": "2026-12-27T09:54:40.000Z"
+    },
+    {
+      "id": "dscf4440",
+      "albumSlug": "birds",
+      "filename": "DSCF4440.JPG",
+      "r2Key": "birds/dscf4440",
+      "title": "",
+      "description": "",
+      "exif": {
+        "camera": "FUJIFILM X-T5",
+        "lens": "XF150-600mmF5.6-8 R LM OIS WR",
+        "focalLength": "600mm",
+        "aperture": "f/8",
+        "shutter": "1/1800",
+        "iso": 1250
+      },
+      "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABQAwCdASoUAA0AP3Gixli0rCejsAgCkC4JQBYdhDgn6QveYAD+JPPV62/6e9DNVH+HqWpJHLaFijX/Ves/om5E02jYAAAA",
+      "width": 7728,
+      "height": 5152,
+      "dateTaken": "2026-12-27T09:54:42.000Z"
+    },
+    {
+      "id": "dscf4489",
+      "albumSlug": "birds",
+      "filename": "DSCF4489.jpg",
+      "r2Key": "birds/dscf4489",
+      "title": "",
+      "description": "",
+      "exif": {
+        "camera": "FUJIFILM X-T5",
+        "lens": "XF150-600mmF5.6-8 R LM OIS WR",
+        "focalLength": "155.4mm",
+        "aperture": "f/8",
+        "shutter": "1/6400",
+        "iso": 4000
+      },
+      "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAgCdASoUAA0AP3Ggxli0q6gjsAgCkC4JYgCdAANEAADs8+dpKvIo0CiiCDSIQeKm6gAA",
+      "width": 5287,
+      "height": 3525,
+      "dateTaken": "2026-12-27T10:17:08.000Z"
     },
     {
       "id": "bigby-jones",
